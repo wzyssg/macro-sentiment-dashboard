@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-12-28T09:00:00Z",
+  "note": "Initial baseline packaged from verified Blocks 1-6 previews.",
+  "blocks": {
+    "b1": "liquidity_dashboard.html",
+    "b2": "asset_vs_vol_preview.html",
+    "b3": "credit_spreads_preview.html",
+    "b4": "risk_on_off_preview.html",
+    "b5": "breadth_correlation_preview.html",
+    "b6": "positioning_leverage_preview.html"
+  }
+}
