@@ -1,12 +1,46 @@
 {
-  "generated_at_utc": "2026-12-28T09:00:00Z",
-  "note": "Initial baseline packaged from verified Blocks 1-6 previews.",
+  "updated_at_utc": "2026-12-28T09:50:25Z",
   "blocks": {
-    "b1": "liquidity_dashboard.html",
-    "b2": "asset_vs_vol_preview.html",
-    "b3": "credit_spreads_preview.html",
-    "b4": "risk_on_off_preview.html",
-    "b5": "breadth_correlation_preview.html",
-    "b6": "positioning_leverage_preview.html"
+    "b1_liquidity": {
+      "dfii10": "2026-12-22",
+      "t10y2y": "2026-12-24",
+      "nfci": "2026-12-18",
+      "anfci": "2026-12-18",
+      "nfci_risk": "2026-12-18",
+      "nfci_credit": "2026-12-18",
+      "nfci_leverage": "2026-12-18",
+      "walcl": "2026-12-16",
+      "reserves": "2026-12-16",
+      "tga": "2026-12-23",
+      "sofr_iorb": "2026-12-23",
+      "dgs6m_spread": "2026-12-22",
+      "ofr_fsi": "2026-12-23"
+    },
+    "b2_volatility": {
+      "spx": "2026-12-24",
+      "gold": "2026-12-24",
+      "oil": "2026-12-24"
+    },
+    "b3_credit": {
+      "hy": "2026-12-23",
+      "ig": "2026-12-23",
+      "ccc": "2026-12-23",
+      "em": "2026-12-23",
+      "eu_hy": "2026-12-23",
+      "ebp": "2026-11-01"
+    },
+    "b4_risk_on_off": {
+      "xly_xlp": "2026-12-24",
+      "sphb_splv": "2026-12-24",
+      "cu_au": "2026-12-28",
+      "dxy": "2026-12-28"
+    },
+    "b6_positioning": {
+      "soybean": "2026-12-21",
+      "soyoil": "2026-12-21",
+      "soymeal": "2026-12-21",
+      "crude": "2026-12-21"
+    },
+    "b5_breadth_corr": "cached (48-variety breadth & cross-market correlations preserved; extend Sina/Yahoo script if needed)"
   }
 }
