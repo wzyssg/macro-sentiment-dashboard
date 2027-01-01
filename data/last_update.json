@@ -1,45 +1,45 @@
 {
-  "updated_at_utc": "2026-12-31T04:33:45Z",
+  "updated_at_utc": "2027-01-01T04:49:29Z",
   "blocks": {
     "b1_liquidity": {
-      "dfii10": "2026-12-29",
-      "t10y2y": "2026-12-30",
+      "dfii10": "2026-12-30",
+      "t10y2y": "2026-12-31",
       "nfci": "2026-12-25",
       "anfci": "2026-12-25",
       "nfci_risk": "2026-12-25",
       "nfci_credit": "2026-12-25",
       "nfci_leverage": "2026-12-25",
-      "walcl": "2026-12-23",
-      "reserves": "2026-12-23",
-      "tga": "2026-12-29",
-      "sofr_iorb": "2026-12-29",
-      "dgs6m_spread": "2026-12-29",
-      "ofr_fsi": "2026-12-28"
+      "walcl": "2026-12-30",
+      "reserves": "2026-12-30",
+      "tga": "2026-12-30",
+      "sofr_iorb": "2026-12-30",
+      "dgs6m_spread": "2026-12-30",
+      "ofr_fsi": "2026-12-29"
     },
     "b2_volatility": {
-      "spx": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1795910400&period2=1798778027&interval=1d)",
-      "gold": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1795910400&period2=1798778027&interval=1d)",
-      "oil": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/USO?period1=1795910400&period2=1798778027&interval=1d)"
+      "spx": "2026-12-31",
+      "gold": "2026-12-31",
+      "oil": "2026-12-31"
     },
     "b3_credit": {
-      "hy": "2026-12-29",
-      "ig": "2026-12-29",
-      "ccc": "2026-12-29",
-      "em": "2026-12-29",
-      "eu_hy": "2026-12-29",
+      "hy": "2026-12-30",
+      "ig": "2026-12-30",
+      "ccc": "2026-12-30",
+      "em": "2026-12-30",
+      "eu_hy": "2026-12-30",
       "ebp": "2026-11-01"
     },
     "b4_risk_on_off": {
-      "xly_xlp": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/XLY?period1=1795910400&period2=1798778028&interval=1d)",
-      "sphb_splv": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/SPHB?period1=1795910400&period2=1798778028&interval=1d)",
-      "cu_au": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1795996800&period2=1798778028&interval=1d)",
-      "dxy": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1795996800&period2=1798778028&interval=1d)"
+      "xly_xlp": "2026-12-31",
+      "sphb_splv": "2026-12-31",
+      "cu_au": "2026-12-31",
+      "dxy": "2026-12-31"
     },
     "b6_positioning": {
-      "soybean": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/ZS%3DF?period1=1783123200&period2=1798778029&interval=1d)",
-      "soyoil": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/ZL%3DF?period1=1783123200&period2=1798778030&interval=1d)",
-      "soymeal": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/ZM%3DF?period1=1783123200&period2=1798778030&interval=1d)",
-      "crude": "cached (429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1783123200&period2=1798778031&interval=1d)"
+      "soybean": "2026-12-28",
+      "soyoil": "2026-12-28",
+      "soymeal": "2026-12-28",
+      "crude": "2026-12-28"
     },
     "b5_breadth_corr": "cached (48-variety breadth & cross-market correlations preserved; extend Sina/Yahoo script if needed)"
   }
