@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T04:49:29Z",
+  "updated_at_utc": "2027-01-02T04:17:40Z",
   "blocks": {
     "b1_liquidity": {
       "dfii10": "2026-12-30",
@@ -14,7 +14,7 @@
       "tga": "2026-12-30",
       "sofr_iorb": "2026-12-30",
       "dgs6m_spread": "2026-12-30",
-      "ofr_fsi": "2026-12-29"
+      "ofr_fsi": "2026-12-30"
     },
     "b2_volatility": {
       "spx": "2026-12-31",
